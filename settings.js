@@ -8,7 +8,7 @@
 window.ADVENT = {
 
   YOUR_NAME: "Tomisin",                       // shows in titles: "David x Tomisin"
-  FRIEND_NAMES: ["David", "Kayla", "Ana", "Anneena", "Ruby", "Jess"], // the 6 presents on your page
+  FRIEND_NAMES: ["David", "Kayla", "Ana", "Neena", "Ruby", "Jess"], // the 6 presents on your page
   YEAR: 2026,                               // doors unlock on Dec 1–25 of this year
   FIRST_DOOR: 13,
   LAST_DOOR: 25,
